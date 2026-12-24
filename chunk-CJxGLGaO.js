@@ -1,0 +1,1 @@
+import{Cn as Q,wn as nt}from"./main-LJBMQRKJ.js";export{nt as createGesture};
